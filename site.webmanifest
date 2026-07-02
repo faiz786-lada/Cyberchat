@@ -1,0 +1,14 @@
+{
+  "name": "CyberChat — Secure Real-Time Chat",
+  "short_name": "CyberChat",
+  "description": "Secure real-time chat platform. Sign up, build your profile, and message anyone instantly.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#050807",
+  "theme_color": "#00ff9c",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
